@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sahil Thosar — Personal Portfolio &amp; Tech Blog built with pure HTML5 and CSS3." />
+  <title>Sahil Thosar | Portfolio &amp; Tech Blog</title>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <!-- Task 1: External CSS Link (No inline styles or <style> tags) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Task 6: Semantic <header> & <nav> -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#hero" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Sahil<span class="brand-accent">.dev</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#gallery">Blog</a></li>
+        <li><a href="#contact" class="btn btn-sm">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Task 6: Semantic <main> -->
+  <main>
+    <!-- Task 3: Hero Section centered horizontally & vertically using Flexbox -->
+    <section id="hero" class="hero-section">
+      <div class="hero-content container">
+        <p class="hero-badge">Available for Internships &amp; Collabs</p>
+        <h1>Building Clean, Fast &amp; Accessible Web Experiences</h1>
+        <p class="hero-subtitle">
+          Hi, I'm <strong>Sahil Thosar</strong> — a Computer Science student, front-end developer,
+          and technical writer crafting modern interfaces with pure HTML5 and CSS3.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Task 2: CSS Box Model & Styling (#about section) -->
+    <section id="about" class="section-about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A quick look at my background, philosophy, and focus areas.</p>
+
+        <article class="about-box">
+          <div class="about-avatar-wrap">
+            <img
+              src="https://picsum.photos/seed/sahil-profile/400/400"
+              alt="Portrait of Sahil Thosar"
+              class="about-avatar"
+              width="260"
+              height="260"
+            />
+          </div>
+          <div class="about-details">
+            <h3>Front-End Developer &amp; Tech Blogger</h3>
+            <p>
+              I specialize in turning complex ideas into intuitive, responsive web interfaces.
+              My focus is on semantic HTML5, scalable CSS architecture (Flexbox &amp; Grid),
+              and writing clear technical articles that help beginners master core web fundamentals.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number">12+</span>
+                <span class="stat-label">Web Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">18</span>
+                <span class="stat-label">Tech Articles</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Pure CSS3</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Task 3: Flexbox Layout (Services / Skills Cards Row) -->
+    <section id="skills" class="section-skills">
+      <div class="container">
+        <h2 class="section-title">Core Skills &amp; Services</h2>
+        <p class="section-subtitle">Built with Flexbox wrapping, alignment, and consistent card spacing.</p>
+
+        <div class="skills-row">
+          <article class="card skill-card">
+            <span class="skill-tag">01 / Structure</span>
+            <h3>Semantic HTML5</h3>
+            <p>
+              Writing accessible, SEO-friendly markup using landmarks, proper heading hierarchy,
+              and clean form controls.
+            </p>
+          </article>
+
+          <article class="card skill-card">
+            <span class="skill-tag">02 / Layout</span>
+            <h3>Flexbox &amp; CSS Grid</h3>
+            <p>
+              Designing fluid 1D navigation bars, card rows, and 2D multi-column dashboard
+              galleries without external frameworks.
+            </p>
+          </article>
+
+          <article class="card skill-card">
+            <span class="skill-tag">03 / Responsive</span>
+            <h3>Mobile-First Queries</h3>
+            <p>
+              Crafting breakpoints for desktop, tablet, and mobile screens with zero horizontal
+              overflow and readable typography.
+            </p>
+          </article>
+
+          <article class="card skill-card">
+            <span class="skill-tag">04 / Writing</span>
+            <h3>Technical Blogging</h3>
+            <p>
+              Breaking down CSS Box Model, specificity, and layout patterns into practical,
+              beginner-friendly tutorials.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Task 4: CSS Grid Layout (Projects / Portfolio Gallery with span 2) -->
+    <section id="projects" class="section-projects">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A multi-column CSS Grid showcase with a featured 2-column project card.</p>
+
+        <div class="projects-grid">
+          <!-- Featured Project spanning 2 columns on desktop -->
+          <article class="card project-card project-featured">
+            <img
+              src="https://picsum.photos/seed/devboard/900/500"
+              alt="DevMetrics Analytics Dashboard preview"
+              class="project-img"
+            />
+            <div class="project-body">
+              <span class="project-category">Featured &bull; CSS Grid &amp; Flexbox</span>
+              <h3>DevMetrics Analytics Dashboard</h3>
+              <p>
+                A responsive developer productivity dashboard featuring modular KPI cards,
+                clean typography, and a 12-column CSS Grid layout.
+              </p>
+              <a href="#contact" class="project-link">Request Case Study &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img
+              src="https://picsum.photos/seed/typecraft/600/400"
+              alt="TypeCraft Minimalist Blog preview"
+              class="project-img"
+            />
+            <div class="project-body">
+              <span class="project-category">Editorial UI</span>
+              <h3>TypeCraft Tech Blog</h3>
+              <p>
+                A distraction-free reading experience with custom CSS variables and fluid
+                article cards.
+              </p>
+              <a href="#contact" class="project-link">View Details &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img
+              src="https://picsum.photos/seed/cloudnotes/600/400"
+              alt="CloudNotes Landing Page preview"
+              class="project-img"
+            />
+            <div class="project-body">
+              <span class="project-category">Landing Page</span>
+              <h3>CloudNotes SaaS</h3>
+              <p>
+                High-contrast SaaS landing page built with pure CSS3 transitions and
+                responsive pricing tiers.
+              </p>
+              <a href="#contact" class="project-link">View Details &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <img
+              src="https://picsum.photos/seed/palettepro/600/400"
+              alt="PalettePro Color System preview"
+              class="project-img"
+            />
+            <div class="project-body">
+              <span class="project-category">Design System</span>
+              <h3>PalettePro Tokens</h3>
+              <p>
+                A curated CSS custom-property token library for accessible contrast ratios
+                and dark/light themes.
+              </p>
+              <a href="#contact" class="project-link">View Details &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Blog / Visual Gallery Section (#gallery) -->
+    <section id="gallery" class="section-gallery">
+      <div class="container">
+        <h2 class="section-title">Latest Tech Blog Posts</h2>
+        <p class="section-subtitle">Notes on CSS architecture, box model mastery, and responsive design.</p>
+
+        <div class="gallery-grid">
+          <article class="card blog-card">
+            <img
+              src="https://picsum.photos/seed/css-box/600/380"
+              alt="CSS Box Model illustration"
+              class="blog-img"
+            />
+            <div class="blog-body">
+              <time datetime="2026-12-10" class="blog-date">Dec 10, 2026</time>
+              <h3>Understanding the CSS Box Model</h3>
+              <p>
+                Why <code>box-sizing: border-box</code> saves hours of layout debugging when
+                combining padding, borders, and fixed widths.
+              </p>
+            </div>
+          </article>
+
+          <article class="card blog-card">
+            <img
+              src="https://picsum.photos/seed/flex-grid/600/380"
+              alt="Flexbox vs CSS Grid illustration"
+              class="blog-img"
+            />
+            <div class="blog-body">
+              <time datetime="2026-12-14" class="blog-date">Dec 14, 2026</time>
+              <h3>Flexbox vs. CSS Grid: When to Use Which</h3>
+              <p>
+                A practical guide to pairing 1D Flexbox navigation bars with 2D CSS Grid
+                project galleries.
+              </p>
+            </div>
+          </article>
+
+          <article class="card blog-card">
+            <img
+              src="https://picsum.photos/seed/media-queries/600/380"
+              alt="Responsive Media Queries illustration"
+              class="blog-img"
+            />
+            <div class="blog-body">
+              <time datetime="2026-12-18" class="blog-date">Dec 18, 2026</time>
+              <h3>Zero-Overflow Responsive Breakpoints</h3>
+              <p>
+                How to structure desktop, tablet, and mobile media queries cleanly without
+                horizontal scrollbars.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Task 6: Clean Contact Form styled with CSS Box Model -->
+    <section id="contact" class="section-contact">
+      <div class="container">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">Have a project idea or question? Send a message below.</p>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Sahil Thosar" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Task 6: Semantic & Responsive <footer> -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Sahil Thosar. Built with pure HTML5 &amp; CSS3.</p>
+      <div class="footer-links">
+        <a href="#hero">Top</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
